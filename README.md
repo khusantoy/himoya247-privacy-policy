@@ -2,6 +2,7 @@
 
 - [O'zbekcha](#uz)
 - [English](#en)
+- [Hisobni o'chirish / Delete your account](#delete-account)
 
 ---
 
@@ -13,7 +14,7 @@
 
 Ushbu maxfiylik siyosati Himoya247 mobil ilovasi (keyingi o'rinlarda — "Ilova") va u bilan bog'liq xizmatlar shaxsga doir ma'lumotlarni qanday yig'ishi, ishlatishi, saqlashi va himoya qilishini tushuntiradi.
 
-Ma'lumotlar operatori: **Himoya247**, (keyingi o'rinlarda — "Biz" yoki "Himoya247 markazi").
+Ma'lumotlar operatori: **Himoya247** (keyingi o'rinlarda — "Biz" yoki "Himoya247 markazi").
 
 Ilovadan foydalanish orqali siz ushbu siyosatga rozilik bildirasiz. Shaxsga doir ma'lumotlarni qayta ishlash O'zbekiston Respublikasining "Shaxsga doir ma'lumotlar to'g'risida"gi Qonuniga muvofiq amalga oshiriladi.
 
@@ -64,7 +65,7 @@ Biz shaxsga doir ma'lumotlarni sotmaymiz. Ma'lumotlar faqat xizmat ishlashi uchu
 - **OpenStreetMap** — xarita tasvirlari ularning serverlaridan yuklanadi. Bunda OpenStreetMap serverlari qurilmangizning IP manzilini va so'ralgan xarita hududini ko'radi.
 - **Davlat organlari** — faqat O'zbekiston Respublikasi qonunchiligida nazarda tutilgan hollarda.
 
-### 5. Ma'lumotlar qayerda va qancha muddat saqlanadi
+### 5. Ma'lumotlar qancha muddat saqlanadi
 
 - Joylashuv tarixi — standart holatda **180 kun**, keyin avtomatik o'chiriladi.
 - Bilaguzukdan kelgan texnik xabarlar — **30 kungacha**.
@@ -86,11 +87,13 @@ Siz quyidagi huquqlarga egasiz:
 - ma'lumotlarni qayta ishlashga roziligingizni qaytarib olish;
 - hisobingizni va ma'lumotlaringizni o'chirishni talab qilish.
 
-Hisobni o'chirish yoki boshqa so'rovlar uchun 8-bo'limdagi aloqa ma'lumotlari orqali murojaat qiling. So'rovingizni qonunchilikda belgilangan muddatda ko'rib chiqamiz. Qonun bo'yicha saqlanishi shart bo'lgan ma'lumotlar (masalan, to'lov hujjatlari) belgilangan muddat tugaguncha saqlanadi.
+Hisobni o'chirish tartibi pastdagi ["Hisob va ma'lumotlarni o'chirish"](#delete-account) bo'limida yozilgan. Boshqa so'rovlar uchun ham shu yo'l bilan murojaat qiling. So'rovingizni qonunchilikda belgilangan muddatda ko'rib chiqamiz. Qonun bo'yicha saqlanishi shart bo'lgan ma'lumotlar (masalan, to'lov hujjatlari) belgilangan muddat tugaguncha saqlanadi.
 
 Bildirishnomalarni telefoningiz sozlamalarida, Face ID / barmoq izini esa Ilova profilida istalgan vaqtda o'chirib qo'yishingiz mumkin.
 
 ### 8. Biz bilan bog'lanish
+- Ilovada: **Profil → Tuman «Inson» markazi** (markazga qo'ng'iroq).
+- Hisobingizni ochgan tuman «Inson» markaziga shaxsan murojaat qilish.
 - Sayt: https://himoya247.uz
 
 ### 9. Bolalar
@@ -109,7 +112,7 @@ Biz ushbu siyosatni yangilashimiz mumkin. Yangi tahrir shu sahifada e'lon qilina
 
 This Privacy Policy explains how the Himoya247 mobile application (the "App") and its related services collect, use, store and protect personal data.
 
-Data controller: **Himoya247**, ("we", "us" or "the Himoya247 center").
+Data controller: **Himoya247** ("we", "us" or "the Himoya247 center").
 
 By using the App you agree to this Policy. Personal data is processed in accordance with the Law of the Republic of Uzbekistan "On Personal Data".
 
@@ -160,7 +163,7 @@ We do not sell personal data. Data is shared only where needed to run the servic
 - **OpenStreetMap** — map images are loaded from their servers, which therefore see your device's IP address and the map area requested.
 - **Government authorities** — only where required by the laws of the Republic of Uzbekistan.
 
-### 5. Where and how long data is stored
+### 5. How long data is stored
 
 - Location history — **180 days** by default, then deleted automatically.
 - Technical messages from the bracelet — up to **30 days**.
@@ -182,11 +185,13 @@ You have the right to:
 - withdraw your consent to processing;
 - request deletion of your account and data.
 
-To delete your account or make any other request, contact us using the details in section 8. We will respond within the period set by law. Data we are legally required to keep (for example payment records) is kept until that period ends.
+How to delete your account is described in the ["Delete your account and data"](#delete-account) section below. Use the same channels for any other request. We will respond within the period set by law. Data we are legally required to keep (for example payment records) is kept until that period ends.
 
 You can turn off notifications in your phone settings, and Face ID / fingerprint unlock in the App profile, at any time.
 
 ### 8. Contact us
+- In the App: **Profile → District «Inson» center** (call the center).
+- In person at the district «Inson» center that opened your account.
 - Website: https://himoya247.uz
 
 ### 9. Children
@@ -195,3 +200,40 @@ The App is intended for adults — guardians. If the monitored person is a minor
 ### 10. Changes to this Policy
 We may update this Policy. The new version will be published on this page and the date above will be updated. We will notify you of significant changes through the App.
 
+---
+
+<a id="delete-account"></a>
+
+## Himoya247: hisob va ma'lumotlarni o'chirish / Delete your account and data
+
+### O'zbekcha
+
+Himoya247 ilovasidagi hisobingizni va unga bog'liq ma'lumotlarni o'chirish uchun:
+
+1. Ilovada **Profil → Tuman «Inson» markazi** ni bosib, markazga qo'ng'iroq qiling yoki hisobingizni ochgan markazga shaxsan boring.
+2. Ilovaga kirishda foydalanadigan telefon raqamingizni ayting va hisobni o'chirishni so'rang.
+3. Markaz xodimi shaxsingizni tasdiqlaydi (shu raqamga SMS kod yoki qayta qo'ng'iroq orqali).
+4. So'rov 30 kun ichida bajariladi va bu haqda sizga xabar beriladi.
+
+**O'chiriladi:** vasiy hisobi (ism-sharif, telefon raqami, sozlamalar), kirish sessiyalari, push-bildirishnoma tokenlari, bildirishnomalar tarixi.
+
+**Saqlanadi:**
+- To'lov yozuvlari — buxgalteriya va soliq qonunchiligida belgilangan muddatgacha.
+- Kuzatiladigan shaxsning ma'lumotlari (joylashuv, salomatlik, signallar) — xizmat shartnomasi tugaguncha, chunki xizmat boshqa vasiylar va markaz uchun davom etishi mumkin. Joylashuv tarixi baribir 180 kundan keyin avtomatik o'chiriladi. Bu ma'lumotlarni ham o'chirish uchun kuzatiladigan shaxs yoki uning qonuniy vakili xizmatni to'xtatishni so'rashi mumkin.
+- Zaxira nusxalarda — 30 kungacha, keyin avtomatik o'chiriladi.
+
+### English
+
+To delete your Himoya247 app account and related data:
+
+1. In the App, open **Profile → District «Inson» center** and call the center, or visit the center that opened your account in person.
+2. Tell them the phone number you use to sign in to the App and ask for your account to be deleted.
+3. Center staff will verify your identity (by an SMS code or a call back to that number).
+4. Your request will be completed within 30 days and we will confirm it to you.
+
+**Deleted:** the guardian account (name, phone number, settings), sign-in sessions, push notification tokens and notification history.
+
+**Kept:**
+- Payment records — for the period required by accounting and tax law.
+- The monitored person's data (location, health, alerts) — until the service agreement ends, because the service may continue for other guardians and the center. Location history is still deleted automatically after 180 days. The monitored person or their legal representative can ask to end the service to have this data deleted too.
+- Backups — up to 30 days, then deleted automatically.
