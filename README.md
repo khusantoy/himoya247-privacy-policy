@@ -1,0 +1,1 @@
+# himoya247-privacy-policy
